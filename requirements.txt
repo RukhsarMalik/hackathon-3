@@ -1,0 +1,2 @@
+# Required for mcp-code-execution skill
+mcp==1.26.0
