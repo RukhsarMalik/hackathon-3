@@ -1,0 +1,15 @@
+version: 1.0.0
+title: fastapi-dapr-agent
+description: Scaffold a FastAPI microservice with Dapr sidecar, Dockerfile, and K8s manifests.
+instructions: |
+  Scaffold a FastAPI + Dapr microservice:
+  1. Run: python .claude/skills/fastapi-dapr-agent/scripts/scaffold.py --name <service-name>
+  2. Verify: python .claude/skills/fastapi-dapr-agent/scripts/verify.py --name <service-name>
+  3. Confirm generated files exist and are valid.
+activities:
+  - Scaffold FastAPI service
+  - Create new microservice
+  - Create agent service with Dapr
+extensions:
+  - type: builtin
+    name: developer

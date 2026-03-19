@@ -1,0 +1,15 @@
+version: 1.0.0
+title: nextjs-k8s-deploy
+description: Build a Next.js Docker image and deploy to Kubernetes on Minikube. Idempotent rolling updates.
+instructions: |
+  Deploy Next.js app to Kubernetes:
+  1. Build image: bash .claude/skills/nextjs-k8s-deploy/scripts/build.sh
+  2. Deploy: bash .claude/skills/nextjs-k8s-deploy/scripts/deploy.sh
+  3. Verify: python .claude/skills/nextjs-k8s-deploy/scripts/verify.py
+activities:
+  - Deploy Next.js app
+  - Deploy frontend to Kubernetes
+  - Containerize Next.js application
+extensions:
+  - type: builtin
+    name: developer

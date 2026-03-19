@@ -1,0 +1,14 @@
+version: 1.0.0
+title: agents-md-gen
+description: Generate or update AGENTS.md for any repository. Inspects directory structure and README.
+instructions: |
+  Generate AGENTS.md for the repository:
+  1. Run: python .claude/skills/agents-md-gen/scripts/generate.py
+  2. Confirm AGENTS.md created/updated at repo root.
+activities:
+  - Create AGENTS.md
+  - Generate agent onboarding documentation
+  - Update agent context file
+extensions:
+  - type: builtin
+    name: developer

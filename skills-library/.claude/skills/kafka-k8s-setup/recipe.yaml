@@ -1,0 +1,15 @@
+version: 1.0.0
+title: kafka-k8s-setup
+description: Deploy Apache Kafka on Kubernetes using Bitnami Helm chart. Idempotent.
+instructions: |
+  Deploy Kafka on Kubernetes:
+  1. Run: bash .claude/skills/kafka-k8s-setup/scripts/deploy.sh
+  2. Verify: python .claude/skills/kafka-k8s-setup/scripts/verify.py
+  3. Confirm all pods Running before proceeding.
+activities:
+  - Deploy Kafka on Kubernetes
+  - Set up event streaming infrastructure
+  - Install Kafka for pub/sub messaging
+extensions:
+  - type: builtin
+    name: developer

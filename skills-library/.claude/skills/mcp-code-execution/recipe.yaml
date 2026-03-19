@@ -1,0 +1,16 @@
+version: 1.0.0
+title: mcp-code-execution
+description: Generate a Python MCP client script that wraps MCP server calls for token efficiency. 80-98% token reduction.
+instructions: |
+  Create MCP client script with code execution pattern:
+  1. Generate: python .claude/skills/mcp-code-execution/scripts/mcp_client.py --server <name> --op <operation> --output <path>
+  2. Verify: python .claude/skills/mcp-code-execution/scripts/verify.py --script <path>
+  3. Confirm output filtered to ≤5 lines.
+activities:
+  - Wrap MCP calls
+  - Optimize MCP token usage
+  - Create MCP client script
+  - Reduce MCP context bloat
+extensions:
+  - type: builtin
+    name: developer

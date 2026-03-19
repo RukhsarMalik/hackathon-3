@@ -1,0 +1,16 @@
+version: 1.0.0
+title: docusaurus-deploy
+description: Build and deploy a Docusaurus documentation site to Kubernetes.
+instructions: |
+  Deploy Docusaurus docs site:
+  1. Build: bash .claude/skills/docusaurus-deploy/scripts/build.sh
+  2. Deploy: bash .claude/skills/docusaurus-deploy/scripts/deploy.sh
+  3. Verify: python .claude/skills/docusaurus-deploy/scripts/verify.py
+activities:
+  - Deploy docs
+  - Build documentation site
+  - Deploy Docusaurus
+  - Publish documentation
+extensions:
+  - type: builtin
+    name: developer

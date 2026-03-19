@@ -1,0 +1,15 @@
+version: 1.0.0
+title: postgres-k8s-setup
+description: Deploy PostgreSQL on Kubernetes and run numbered schema migrations. Idempotent.
+instructions: |
+  Deploy PostgreSQL and run migrations:
+  1. Run: bash .claude/skills/postgres-k8s-setup/scripts/deploy.sh
+  2. Run migrations: python .claude/skills/postgres-k8s-setup/scripts/migrate.py
+  3. Verify: python .claude/skills/postgres-k8s-setup/scripts/verify.py
+activities:
+  - Deploy PostgreSQL on Kubernetes
+  - Set up database
+  - Run schema migrations
+extensions:
+  - type: builtin
+    name: developer
