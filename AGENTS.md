@@ -13,21 +13,32 @@
   .claude/
     commands/
     skills/
-  AGENTS.md
   CLAUDE.md
   README.md
   docs/
     skill-development-guide.md
+  goose-x86_64-pc-windows-gnu.zip
   history/
     prompts/
   learnflow-app/
+    .gitignore
+    AGENTS.md
     docs/
     frontend/
     infrastructure/
     k8s/
     mcp-server/
-    services/
   requirements.txt
+  services/
+    code-review/
+    concepts/
+    debug/
+    exercise/
+    progress/
+    triage/
+  skills-library/
+    .claude/
+    README.md
   specs/
     001-skills-library/
     002-skills-build-prompt/

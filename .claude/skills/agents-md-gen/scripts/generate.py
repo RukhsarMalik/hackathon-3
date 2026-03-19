@@ -147,7 +147,8 @@ def main():
             custom_block
         )
 
-    agents_md.write_text(content)
+    content = content.encode('utf-8').decode('utf-8')
+    agents_md.write_text(content.encode('utf-8', 'replace').decode('utf-8'))
     sections = content.count("\n## ")
     print(f"✓ AGENTS.md generated — {sections} sections")
 
